@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+models/
+plugin/bin/
+plugin/obj/
+plugin/Directory.Build.props
